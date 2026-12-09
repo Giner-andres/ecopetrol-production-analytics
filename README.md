@@ -67,7 +67,7 @@ Análise de concentração via **Pareto 80/20**, ranking de crescimento e contra
 Camada de governança e *Data Literacy* detalhando cobertura temporal, arquitetura, regras de negócio do semáforo operacional, aviso legal de projeto independente e glossário de siglas técnicas (**KBOEPD, YoY, QoQ, YTD, Pareto 80/20 e Waterfall**).
 
 <p align="center">
-  <img src="./documentacao_glossario.jpg" alt="Tela Documentação Técnica e Glossário - Ecopetrol" width="850"/>
+  <img src="./documentacao_glossario.png" alt="Tela Documentação Técnica e Glossário - Ecopetrol" width="850"/>
 </p>
 
 ---
